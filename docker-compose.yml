@@ -1,0 +1,17 @@
+version: '3.8'
+
+services:
+  api:
+    build: .
+    container_name: healthai_api
+    ports:
+      - "8084:8080"
+    env_file:
+      - .env
+    networks:
+      - healthai_network
+
+networks:
+  healthai_network:
+    external: true
+    name: healthai_network

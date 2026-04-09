@@ -1,4 +1,4 @@
-package fr.healthai.backendmspr.mapping;
+package fr.healthai.backendmspr.Entity;
 
 import jakarta.persistence.*;
 import java.math.BigDecimal;
@@ -8,7 +8,7 @@ import java.math.BigDecimal;
 public class Patient {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private Long id;
+    private Integer id;
     private Integer age;
     private String gender;
     @Column(name = "weight_kg")

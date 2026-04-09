@@ -1,4 +1,4 @@
-package fr.healthai.backendmspr.mapping;
+package fr.healthai.backendmspr.Entity;
 
 import jakarta.persistence.*;
 
@@ -7,7 +7,7 @@ import jakarta.persistence.*;
 public class MealType {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private Long id;
+    private Integer id;
     private String name;
     // getters et setters
 }

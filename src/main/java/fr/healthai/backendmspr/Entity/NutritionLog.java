@@ -1,4 +1,4 @@
-package fr.healthai.backendmspr.mapping;
+package fr.healthai.backendmspr.Entity;
 
 import jakarta.persistence.*;
 import java.math.BigDecimal;
@@ -9,7 +9,7 @@ import java.sql.Timestamp;
 public class NutritionLog {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private Long id;
+    private Integer id;
     @ManyToOne
     @JoinColumn(name = "food_id", referencedColumnName = "id")
     private Food food;

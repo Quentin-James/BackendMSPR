@@ -1,10 +1,15 @@
 package fr.healthai.backendmspr.Entity;
 
 import jakarta.persistence.*;
+import lombok.Getter;
+import lombok.Setter;
+
 import java.math.BigDecimal;
 
 @Entity
 @Table(name = "health_profiles")
+@Getter
+@Setter
 public class HealthProfile {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)

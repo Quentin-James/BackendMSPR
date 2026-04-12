@@ -1,11 +1,16 @@
 package fr.healthai.backendmspr.Entity;
 
 import jakarta.persistence.*;
+import lombok.Getter;
+import lombok.Setter;
+
 import java.math.BigDecimal;
 import java.sql.Timestamp;
 
 @Entity
 @Table(name = "nutrition_logs")
+@Getter
+@Setter
 public class NutritionLog {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
@@ -28,6 +33,5 @@ public class NutritionLog {
     private Integer waterIntake;
     @Column(name = "created_at")
     private Timestamp createdAt;
-    // getters et setters
 }
 

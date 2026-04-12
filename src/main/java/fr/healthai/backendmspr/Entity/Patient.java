@@ -21,6 +21,11 @@ public class Patient {
     @Column(name = "height_cm")
     private BigDecimal heightCm;
     private BigDecimal bmi;
-    // getters et setters
-}
 
+    // ← Ajouter ces deux relations
+    @OneToOne(mappedBy = "patient", cascade = CascadeType.ALL)
+    private HealthProfile healthProfile;
+
+    @OneToOne(mappedBy = "patient", cascade = CascadeType.ALL)
+    private DietPreference dietPreference;
+}
